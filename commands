@@ -1,0 +1,15 @@
+pip install flask
+pip install flask-sqlalchemy
+pip install flask-jwt-extended
+pip install pymysql
+pip install cryptography
+# Save everything to requirements.txt
+pip freeze > requirements.txt
+# Create the virtual environment
+python -m venv venv
+# Activate — Windows
+venv\Scripts\activate
+
+# Activate — Mac / Linux
+source venv/bin/activate
+# You should see (venv) at the start of your terminal promp
